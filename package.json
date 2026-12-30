@@ -1,0 +1,44 @@
+{
+  "name": "puresku-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for PureSKU: inspect WooCommerce, Shopify, and PrestaShop 9 catalogs, find missing product texts or alt text, and publish approved updates.",
+  "mcpName": "io.github.Kuklyshyn/puresku-mcp-server",
+  "type": "module",
+  "bin": {
+    "puresku-mcp-server": "./bin/puresku-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "puresku",
+    "woocommerce",
+    "shopify",
+    "prestashop",
+    "ecommerce",
+    "product-catalog",
+    "alt-text",
+    "claude"
+  ],
+  "author": "PureSKU <support@puresku.com> (https://puresku.com)",
+  "license": "MIT",
+  "homepage": "https://puresku.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kuklyshyn/puresku-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kuklyshyn/puresku-mcp-server/issues"
+  },
+  "scripts": {
+    "test": "node bin/puresku-mcp.mjs --version"
+  }
+}
