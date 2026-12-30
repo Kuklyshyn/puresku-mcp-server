@@ -5,7 +5,7 @@
   "mcpName": "io.github.Kuklyshyn/puresku-mcp-server",
   "type": "module",
   "bin": {
-    "puresku-mcp-server": "./bin/puresku-mcp.mjs"
+    "puresku-mcp-server": "bin/puresku-mcp.mjs"
   },
   "files": [
     "bin/",
@@ -33,7 +33,7 @@
   "homepage": "https://puresku.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Kuklyshyn/puresku-mcp-server.git"
+    "url": "git+https://github.com/Kuklyshyn/puresku-mcp-server.git"
   },
   "bugs": {
     "url": "https://github.com/Kuklyshyn/puresku-mcp-server/issues"
